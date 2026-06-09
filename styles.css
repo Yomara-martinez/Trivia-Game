@@ -1,0 +1,65 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: antiquewhite;
+}
+
+.question-card{
+box-shadow:0 4px 20px rgba(0, 0, 0, 0.1) ;
+padding:2.5 rem ;
+width: 100%;
+}
+
+.question-text{
+    font-weight:bold;
+}
+
+.answer-btn{
+    width: 100%;
+    cursor: pointer;
+}
+.submit-btn:hover{
+background-color:#6b6767;
+}
+
+/* Applied to the button the player clicked — correct answer */
+.correct {
+  background-color: #4caf50;
+  color: white;
+  border-color: #388e3c;
+}
+
+/* Applied to the button the player clicked — wrong answer */
+.wrong {
+  background-color: #e53935;
+  color: white;
+  border-color: #c62828;
+}
+
+/* Applied to all answer buttons after a choice is made */
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: default;
+}
+
+/* Applied to #question-card after an answer is locked in */
+.answered {
+  border-left: 4px solid #90a4ae;
+}
+
+/* Hides an element — used on next-btn and end-screen initially */
+.hidden {
+  display: none;
+}
+
+.end-screen{
+    background-color: #e53935;
+    font-weight: bold;
+    text-align: center;
+}

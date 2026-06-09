@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1 id="game-title">Quick Fire Trivia</h1>
+  <div id="score-display">Score: <span id="score">0</span></div>
+
+  <section id="question-card">
+    <p id="question-number">Question 1 of 5</p>
+    <h2 id="question-text">What is the best anime ever?</h2> 
+    <ul id="answer-list">
+        <li><button class="answer-btn">FMAB</button></li>
+        <li><button class="answer-btn">Naruto</button></li>
+        <li><button class="answer-btn">Sakura Card Captor </button></li>
+        <li><button class="answer-btn">SNK</button></li>
+    </ul>
+
+    <button id="next-btn" class="hidden"></button>
+    <section id="end-screen" class="hidden"></section>
+  </section>
+</header>
+    <main id="game"></main>
+    <script src="script.js" defer></script>
+</main>
+</body>
+
+</html>
